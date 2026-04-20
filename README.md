@@ -1,0 +1,2 @@
+# A-ENGENHARIA-DE-PROMPTS-EM-LLMS-COMO-ESTRATEGIA-PARA-A-GERACAO-DE-HISTORIAS-DE-USUARIO
+Repositório dos dados empíricos referentes a pesquisa.
